@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/vikki67i/devops-ci-app"
+app_tag: "23ad724ebe88f13fb0645ac61a399d816f402e42"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
